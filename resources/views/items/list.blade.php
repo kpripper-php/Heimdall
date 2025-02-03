@@ -3,7 +3,13 @@
 @section('content')
         <section class="module-container">
             <header>
-                <div class="section-title">Application list</div>
+                <div class="section-title">
+                    Application list
+                    @if( isset($trash) && $trash->count() > 0 )
+                        <a class="trashed" href="{{ route('items.index', ['trash' => true]) }}">View trash ({{ $trash->count() }})</a>
+                    @endif
+
+                </div>
                 <div class="module-actions">
                     <a href="{{ route('items.create') }}" title="" class="button"><i class="fa fa-plus"></i><span>Add</span></a>
                 </div>
