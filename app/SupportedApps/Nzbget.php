@@ -12,7 +12,8 @@ class Nzbget implements Contracts\Applications {
     }
     public function configDetails()
     {
-        return 'nzbget';
+        //return 'nzbget';
+        return null;
     }
    
 }
