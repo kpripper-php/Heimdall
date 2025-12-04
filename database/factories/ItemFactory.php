@@ -4,7 +4,6 @@ namespace Database\Factories;
 
 use App\Item;
 use Illuminate\Database\Eloquent\Factories\Factory;
-use Illuminate\Support\Str;
 
 class ItemFactory extends Factory
 {
@@ -20,7 +19,7 @@ class ItemFactory extends Factory
      *
      * @return array
      */
-    public function definition()
+    public function definition(): array
     {
         return [
             'title' => $this->faker->unique()->text(),
